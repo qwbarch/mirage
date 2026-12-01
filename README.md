@@ -109,11 +109,6 @@ To anyone who was excited for the v2 update: I apologize for the disappointment,
 - [AutoStart](https://thunderstore.io/c/lethal-company/p/qwbarch/AutoStart/) - A mod for developers. Helps you get into the game on multiple clients while also pulling the lever for you.
 - [DriftwoodYeet](https://thunderstore.io/c/lethal-company/p/qwbarch/DriftwoodYeet/) - Yeet.
 
-## Can I reupload the mod to Thunderstore?
-
-No, reuploading the mod to Thunderstore is not permitted. If you are creating a modpack, please use the official mod.  
-If you're making small changes for your friends, you will need to share the compiled ``.dll`` directly with them, and then import it locally.
-
 ## Credits
 
 - [1DWalker](https://github.com/1DWalker) - Huge thanks for all the hard work put towards the v2 update. While the v2 update will no longer be released, I still want to point out that the update would not have even been possible without his work towards the machine-learning part of the codebase.  
